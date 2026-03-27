@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">One Click Payment Demo</string>
+    <string name="payment_home_title">결제 홈</string>
+    <string name="amount_hint">금액 입력 (원)</string>
+    <string name="method_nfc_mock">NFC Mock</string>
+    <string name="method_qr_mock">QR Mock</string>
+    <string name="method_card_mock">Card Mock</string>
+    <string name="allow_back_during_processing">처리 중 뒤로가기 허용</string>
+    <string name="request_payment">결제 요청</string>
+    <string name="go_history">이력 보기</string>
+    <string name="go_log">로그 보기</string>
+    <string name="processing_title">결제 처리 중</string>
+    <string name="processing_desc">결제를 처리하고 있습니다. 잠시만 기다려 주세요.</string>
+    <string name="result_title">결제 결과</string>
+    <string name="retry">재시도</string>
+    <string name="go_home">홈으로</string>
+    <string name="history_title">최근 결제 이력</string>
+    <string name="log_title">결제 로그</string>
+    <string name="empty_history">결제 이력이 없습니다.</string>
+    <string name="empty_log">로그가 없습니다.</string>
+    <string name="status_format">상태: %1$s</string>
+    <string name="amount_format">금액: %1$d원</string>
+    <string name="time_format">시간: %1$s</string>
+    <string name="reason_format">사유: %1$s</string>
+    <string name="retry_count_format">재시도 횟수: %1$d</string>
+    <string name="go_result_log">결과 로그 보기</string>
+</resources>

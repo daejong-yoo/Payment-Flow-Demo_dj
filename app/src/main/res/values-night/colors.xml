@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="payment_bg">#FF12141A</color>
+    <color name="payment_card_bg">#FF1D2230</color>
+    <color name="payment_primary">#FF7F9BFF</color>
+    <color name="status_success">#FF5FD38F</color>
+    <color name="status_fail">#FFFF6B76</color>
+    <color name="status_cancelled">#FFB0B7C3</color>
+    <color name="status_timeout">#FFFFB347</color>
+    <color name="status_processing">#FF8AA2FF</color>
+</resources>

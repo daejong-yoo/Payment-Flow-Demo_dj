@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/paymentHomeFragment">
+
+    <fragment
+        android:id="@+id/paymentHomeFragment"
+        android:name="com.djyoo.payment_flow.presentation.payment.PaymentHomeFragment"
+        android:label="Payment Home">
+        <action
+            android:id="@+id/action_home_to_processing"
+            app:destination="@id/processingFragment" />
+        <action
+            android:id="@+id/action_home_to_history"
+            app:destination="@id/historyFragment" />
+        <action
+            android:id="@+id/action_home_to_log"
+            app:destination="@id/logFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/processingFragment"
+        android:name="com.djyoo.payment_flow.presentation.processing.ProcessingFragment"
+        android:label="Processing">
+        <action
+            android:id="@+id/action_processing_to_result"
+            app:destination="@id/resultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.djyoo.payment_flow.presentation.result.ResultFragment"
+        android:label="Result">
+        <action
+            android:id="@+id/action_result_to_home"
+            app:destination="@id/paymentHomeFragment" />
+        <action
+            android:id="@+id/action_result_to_processing"
+            app:destination="@id/processingFragment" />
+        <action
+            android:id="@+id/action_result_to_log"
+            app:destination="@id/logFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.djyoo.payment_flow.presentation.history.HistoryFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/logFragment"
+        android:name="com.djyoo.payment_flow.presentation.log.LogFragment"
+        android:label="Log" />
+</navigation>
